@@ -1,6 +1,6 @@
 Welcome to the EnhancES wiki!
 
-Soon you will find the complete updated "Handbook" and all Method Sheets here.
+Soon you will find the complete updated "Manual" and all Method Sheets here.
 
 ## Method Sheets
 
