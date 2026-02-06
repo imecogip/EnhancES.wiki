@@ -10,4 +10,4 @@ Welcome to the EnhancES Wiki! You'll find our documentation here.
 
 [2.1.2.2-Noise-reduction-by-vegetation-structures](https://github.com/imecogip/EnhancES/wiki/2.1.2.2-Noise-reduction-by-vegetation-structures)
 
-[2.1.2.3 Visual screening] ()
+[2.1.2.3 Visual screening] (https://github.com/imecogip/EnhancES/wiki/2.1.2.3-Visual-screening)
