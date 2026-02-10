@@ -8,25 +8,25 @@ Welcome to the EnhancES Wiki! You'll find our documentation here.
 
 [1.1.1.2 Wood-surplus-per-year](https://github.com/imecogip/EnhancES/wiki/1.1.1.2-Wood-surplus-per-year)
 
-[2.1.1.2 a Filtered substance-PM 10] (https://github.com/imecogip/EnhancES/wiki/2.1.1.2-a-Filtered-substance-(PM--10))
+[2.1.1.2 a Filtered substance-PM10](https://github.com/imecogip/EnhancES/wiki/2.1.1.2-a-Filtered-substance-(PM--10))
 
-[2.1.1.2 b Carbon Sequestration Tool-C] (https://github.com/imecogip/EnhancES/wiki/2.1.1.2-b-Carbon-Sequestration-Tool-(C))
+[2.1.1.2 b Carbon Sequestration Tool-C](https://github.com/imecogip/EnhancES/wiki/2.1.1.2-b-Carbon-Sequestration-Tool-(C))
 
 [2.2.1.3 a Flash flood regulation-Retention Tool](https://github.com/imecogip/EnhancES/wiki/2.2.1.3-a-Flash-flood-regulation-(Retention-Tool))
 
-[2.2.1.3 b Groundwater recharge-(mm a)-Base Flow Tool] (https://github.com/imecogip/EnhancES/wiki/2.2.1.3-b-Groundwater-recharge-(mm-a)-(Base-Flow-Tool))
+[2.2.1.3 b Groundwater recharge-(mm a)-Base Flow Tool](https://github.com/imecogip/EnhancES/wiki/2.2.1.3-b-Groundwater-recharge-(mm-a)-(Base-Flow-Tool))
 
 [2.1.2.2 Noise-reduction-by-vegetation-structures (dB)](https://github.com/imecogip/EnhancES/wiki/2.1.2.2-Noise-reduction-by-vegetation-structures-(dB))
 
 [2.1.2.3 Visual screening](https://github.com/imecogip/EnhancES/wiki/2.1.2.3-Visual-screening)
 
-[2.2.2.1 Pollination] (https://github.com/imecogip/EnhancES/wiki/2.2.2.1-Pollination)
+[2.2.2.1 Pollination](https://github.com/imecogip/EnhancES/wiki/2.2.2.1-Pollination)
 
 [2.2.2.3 Maintaining populations and habitats](https://github.com/imecogip/EnhancES/wiki/2.2.2.3-Maintaining-populations-and-habitats)
 
 [2.2.5.1 Self‐purification potential (‐)](https://github.com/imecogip/EnhancES/wiki/2.2.5.1-Self%E2%80%90purification-potential-(%E2%80%90))
 
-[2.2.6.2 Temperature regulation (Kelvin)] (https://github.com/imecogip/EnhancES/wiki/2.2.6.2-Temperature-regulation-(Kelvin))
+[2.2.6.2 Temperature regulation-Kelvin](https://github.com/imecogip/EnhancES/wiki/2.2.6.2-Temperature-regulation-(Kelvin))
 
 [3.1.1.1 Recreation active](https://github.com/imecogip/EnhancES/wiki/3.1.1.1-Recreation-active)
 
