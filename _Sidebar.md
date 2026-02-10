@@ -12,13 +12,13 @@ Welcome to the EnhancES Wiki! You'll find our documentation here.
 
 [2.1.1.2 b Carbon Sequestration Tool-C](https://github.com/imecogip/EnhancES/wiki/2.1.1.2-b-Carbon-Sequestration-Tool-(C))
 
-[2.2.1.3 a Flash flood regulation-Retention Tool](https://github.com/imecogip/EnhancES/wiki/2.2.1.3-a-Flash-flood-regulation-(Retention-Tool))
-
-[2.2.1.3 b Groundwater recharge-(mm a)-Base Flow Tool](https://github.com/imecogip/EnhancES/wiki/2.2.1.3-b-Groundwater-recharge-(mm-a)-(Base-Flow-Tool))
-
 [2.1.2.2 Noise-reduction-by-vegetation-structures (dB)](https://github.com/imecogip/EnhancES/wiki/2.1.2.2-Noise-reduction-by-vegetation-structures-(dB))
 
 [2.1.2.3 Visual screening](https://github.com/imecogip/EnhancES/wiki/2.1.2.3-Visual-screening)
+
+[2.2.1.3 a Flash flood regulation-Retention Tool](https://github.com/imecogip/EnhancES/wiki/2.2.1.3-a-Flash-flood-regulation-(Retention-Tool))
+
+[2.2.1.3 b Groundwater recharge-(mm a)-Base Flow Tool](https://github.com/imecogip/EnhancES/wiki/2.2.1.3-b-Groundwater-recharge-(mm-a)-(Base-Flow-Tool))
 
 [2.2.2.1 Pollination](https://github.com/imecogip/EnhancES/wiki/2.2.2.1-Pollination)
 
