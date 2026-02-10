@@ -8,13 +8,13 @@ Welcome to the EnhancES Wiki! You'll find our documentation here.
 
 [1.1.1.2 Wood-surplus-per-year](https://github.com/imecogip/EnhancES/wiki/1.1.1.2-Wood-surplus-per-year)
 
-[2.1.1.2 a Filtered substance (PM 10)] (https://github.com/imecogip/EnhancES/wiki/2.1.1.2-a-Filtered-substance-(PM--10))
+[2.1.1.2 a Filtered substance-PM 10] (https://github.com/imecogip/EnhancES/wiki/2.1.1.2-a-Filtered-substance-(PM--10))
 
-[2.1.1.2 b Carbon Sequestration Tool (C)] (https://github.com/imecogip/EnhancES/wiki/2.1.1.2-b-Carbon-Sequestration-Tool-(C))
+[2.1.1.2 b Carbon Sequestration Tool-C] (https://github.com/imecogip/EnhancES/wiki/2.1.1.2-b-Carbon-Sequestration-Tool-(C))
 
-[2.2.1.3 a Flash flood regulation (Retention Tool)](https://github.com/imecogip/EnhancES/wiki/2.2.1.3-a-Flash-flood-regulation-(Retention-Tool))
+[2.2.1.3 a Flash flood regulation-Retention Tool](https://github.com/imecogip/EnhancES/wiki/2.2.1.3-a-Flash-flood-regulation-(Retention-Tool))
 
-[2.2.1.3 b Groundwater recharge (mm a) (Base Flow Tool)] (https://github.com/imecogip/EnhancES/wiki/2.2.1.3-b-Groundwater-recharge-(mm-a)-(Base-Flow-Tool))
+[2.2.1.3 b Groundwater recharge-(mm a)-Base Flow Tool] (https://github.com/imecogip/EnhancES/wiki/2.2.1.3-b-Groundwater-recharge-(mm-a)-(Base-Flow-Tool))
 
 [2.1.2.2 Noise-reduction-by-vegetation-structures (dB)](https://github.com/imecogip/EnhancES/wiki/2.1.2.2-Noise-reduction-by-vegetation-structures-(dB))
 
