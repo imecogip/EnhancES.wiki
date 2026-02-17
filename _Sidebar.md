@@ -4,7 +4,7 @@ Welcome to the EnhancES Wiki! You'll find our whole documentation here soon.
 
 
 ## Manual
-[01.Introduction](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.1.-Introduction)
+[01. Introduction](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.1.-Introduction)
 ## Method Sheets
 
 [1.1.1.1 Agricultural-Site-Quality-Index (ASQI)](https://github.com/imecogip/EnhancES/wiki/1.1.1.1-Agricultural-Site-Quality-Index-(ASQI))
