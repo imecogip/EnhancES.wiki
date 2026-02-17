@@ -3,7 +3,7 @@ Welcome to the EnhancES wiki!
 Soon you will find the completely updated "Manual" here.
 
 ## Manual
-[0[01. Introduction](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.1.-Introduction)
+[01. Introduction](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.1.-Introduction)
 
 [02. Preprocessing Model for LULC Homogenization, Extension and Quality Check](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.2.-Preprocessing-Model-for-LULC-Homogenization,-Extension-and-Quality-Check)
 
