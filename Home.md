@@ -5,6 +5,54 @@ Soon you will find the completely updated "Manual" here.
 ## Manual
 [01. Introduction](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.1.-Introduction)
 
+[02. ]()
+
+[03. ]()
+
+[04. ]()
+
+[05. ]()
+
+[06. ]()
+
+[07. ]()
+
+[08. ]()
+
+[09. ]()
+
+[10. ]()
+
+[11. ]()
+
+[12. ]()
+
+[13. ]()
+
+[14. ]()
+
+[15. ]()
+
+[16. ]()
+
+[17. ]()
+
+[18. ]()
+
+[19. ]()
+
+[20. ]()
+
+[21. ]()
+
+[22. ]()
+
+[23. ]()
+
+[24. ]()
+
+[25. ]()
+
 ## Method Sheets
 
 [1.1.1.1 Agricultural-Site-Quality-Index (ASQI)](https://github.com/imecogip/EnhancES/wiki/1.1.1.1-Agricultural-Site-Quality-Index-(ASQI))
