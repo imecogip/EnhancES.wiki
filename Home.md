@@ -8,7 +8,7 @@ Soon you will find the completely updated "Manual" here.
 
 [1.1.1.2 Wood-surplus-per-year](https://github.com/imecogip/EnhancES/wiki/1.1.1.2-Wood-surplus-per-year)
 
-[2.1.1.2 a Filtered substance-(PM10)](https://github.com/imecogip/EnhancES/wiki/2.1.1.2-a-Filtered-substance-(PM--10))
+[2.1.1.2 a Filtered substance-(PM10)](https://github.com/imecogip/EnhancES/wiki/2.1.1.2-a-Filtered-substance-(PM10))
 
 [2.1.1.2 b Carbon Sequestration Tool (C)](https://github.com/imecogip/EnhancES/wiki/2.1.1.2-b-Carbon-Sequestration-Tool-(C))
 
