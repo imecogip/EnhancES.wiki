@@ -3,6 +3,7 @@ Welcome to the EnhancES wiki!
 Soon you will find the completely updated "Manual" here.
 
 ## Manual
+[01. Introduction](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.1.-Introduction)
 
 ## Method Sheets
 
