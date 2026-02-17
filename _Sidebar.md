@@ -5,9 +5,7 @@ Welcome to the EnhancES Wiki! You'll find our documentation here.
 ## Method Sheets
 
 [1.1.1.1 Agricultural-Site-Quality-Index (ASQI)](https://github.com/imecogip/EnhancES/wiki/1.1.1.1-Agricultural-Site-Quality-Index-(ASQI))
-
 [1.1.1.2 Wood-surplus-per-year](https://github.com/imecogip/EnhancES/wiki/1.1.1.2-Wood-surplus-per-year)
-
 [2.1.1.2 a Filtered substance-(PM10)](https://github.com/imecogip/EnhancES/wiki/2.1.1.2-a-Filtered-substance-(PM10))
 
 [2.1.1.2 b Carbon Sequestration Tool (C)](https://github.com/imecogip/EnhancES/wiki/2.1.1.2-b-Carbon-Sequestration-Tool-(C))
