@@ -11,7 +11,7 @@ Soon you will find the completely updated "Manual" here.
 
 [04. CICES 1.1.1.2: Wood Production (Wood Production Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.4.-CICES-1.1.1.2:-Wood-Production-(Wood-Production-Tool))
 
-[05. CICES 2.1.1.2a: Mediation of traffic‐caused pollution (PM10 Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.5.-CICES-2.1.1.2a:-Mediation-of-traffic%E2%80%90caused-pollution-(PM-sub-10--sub--Tool))
+[05. CICES 2.1.1.2a: Mediation of traffic‐caused pollution (PM10 Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.5.-CICES-2.1.1.2a:-Mediation-of-traffic%E2%80%90caused-pollution-(PM10 Tool))
 
 [06. comming soon]()
 
