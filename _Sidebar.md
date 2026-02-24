@@ -14,17 +14,17 @@ Welcome to the EnhancES Wiki! You'll find our whole documentation here soon.
 
 [05. CICES 2.1.1.2a: Mediation of traffic‐caused pollution (PM10 Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.05.-CICES-2.1.1.2a:-Mediation-of-traffic%E2%80%90caused-pollution-(PM10---Tool))
 
-[06. comming soon]()
+[06. comming soon](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.06.-CICES-2.1.1.2b:-Mediation-of-Carbon-Dioxide-by-Sequestration-and-Storage-(NPP-Biomass-Tool))
 
-[07. comming soon]()
+[07. comming soon](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.07.-CICES-2.1.2.2:-Ability-of-biotope-unites-to-reduce-noise-emitted-by-user-defined-sources-(Noise-Attenuation-Tool))
 
-[08. comming soon]()
+[08. comming soon](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.08.-CICES-2.1.2.3:-Reduction-of-the-visual-impact-of-human-structures-on-people-by-vegetation-(Visual-Screening-Tool))
 
-[09. comming soon]()
+[09. comming soon](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.09.-CICES-2.2.1.3a:-Water-Flow-Regulation-(Retention-Tool))
 
-[10. comming soon]()
+[10. comming soon](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.10.-CICES-2.2.1.3b:-Water-Flow-Regulation-(Base-Flow-Tool))
 
-[11. comming soon]()
+[11. comming soon](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.11.-CICES-2.2.2.1.-Habitat-Suitability-for-Pollinators-(Pollination-Tool))
 
 [12. comming soon]()
 
