@@ -3,6 +3,7 @@ Welcome to the EnhancES wiki!
 Soon you will find the completely updated "Manual" here.
 
 ## Manual
+
 [01. Introduction](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.01.-Introduction)
 
 [02. Preprocessing Model for LULC Homogenization, Extension and Quality Check](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.02.-Preprocessing-Model-for-LULC-Homogenization,-Extension-and-Quality-Check)
@@ -23,9 +24,9 @@ Soon you will find the completely updated "Manual" here.
 
 [10. CICES 2.2.1.3b: Water Flow Regulation (Base Flow Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.10.-CICES-2.2.1.3b:-Water-Flow-Regulation-(Base-Flow-Tool))
 
-[11. CICES 2.2.2.1: Habitat Suitability for Pollinators (Pollination Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.11.-CICES-2.2.2.1.-Habitat-Suitability-for-Pollinators-(Pollination-Tool))
+[11. CICES 2.2.2.1: Habitat Suitability for Pollinators (Pollination Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.11.-CICES-2.2.2.1:.-Habitat-Suitability-for-Pollinators-(Pollination-Tool))
 
-[12. CICES 2.2.2.3: Maintaining populations and habitats (Habitat Nursery Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.12.-CICES-2.2.2.3.-Maintaining-populations-and-habitats-(Habitat-Nursery-Tool))
+[12. CICES 2.2.2.3: Maintaining populations and habitats (Habitat Nursery Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.12.-CICES-2.2.2.3:.-Maintaining-populations-and-habitats-(Habitat-Nursery-Tool))
 
 [13. comming soon]()
 
