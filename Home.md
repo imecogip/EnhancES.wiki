@@ -1,5 +1,6 @@
 
-<img width="949" height="939" alt="0000" src="https://github.com/user-attachments/assets/211bdb12-2ebc-4dc6-8a6e-5384486cc855" />
+<img width="869" height="885" alt="0000__N" src="https://github.com/user-attachments/assets/0dd9b4f6-b17f-4d0f-af5d-4f2ea59b49ed" />
+
 
 Welcome to the EnhancES wiki!
 
