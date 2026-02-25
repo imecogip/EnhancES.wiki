@@ -24,9 +24,9 @@ Soon you will find the completely updated "Manual" here.
 
 [10. CICES 2.2.1.3b: Water Flow Regulation (Base Flow Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.10.-CICES-2.2.1.3b:-Water-Flow-Regulation-(Base-Flow-Tool))
 
-[11. CICES 2.2.2.1: Habitat Suitability for Pollinators (Pollination Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.11.-CICES-2.2.2.1:.-Habitat-Suitability-for-Pollinators-(Pollination-Tool))
+[11. CICES 2.2.2.1: Habitat Suitability for Pollinators (Pollination Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.11.-CICES-2.2.2.1:-Habitat-Suitability-for-Pollinators-(Pollination-Tool))
 
-[12. CICES 2.2.2.3: Maintaining populations and habitats (Habitat Nursery Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.12.-CICES-2.2.2.3:.-Maintaining-populations-and-habitats-(Habitat-Nursery-Tool))
+[12. CICES 2.2.2.3: Maintaining populations and habitats (Habitat Nursery Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.12.-CICES-2.2.2.3:-Maintaining-populations-and-habitats-(Habitat-Nursery-Tool))
 
 [13. comming soon]()
 
