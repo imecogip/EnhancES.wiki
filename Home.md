@@ -1,3 +1,6 @@
+
+<img width="949" height="939" alt="0000" src="https://github.com/user-attachments/assets/211bdb12-2ebc-4dc6-8a6e-5384486cc855" />
+
 Welcome to the EnhancES wiki!
 
 Soon you will find the completely updated "Manual" here.
