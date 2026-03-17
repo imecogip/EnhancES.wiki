@@ -31,33 +31,33 @@ Soon you will find the completely updated "Manual" here.
 
 [12. CICES 2.2.2.3: Maintaining populations and habitats (Habitat Nursery Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.12.-CICES-2.2.2.3:-Maintaining-populations-and-habitats-(Habitat-Nursery-Tool))
 
-[13. comming soon]()
+[13. CICES 2.2.5.2: Regulation of the chemical condition of freshwaters by liv‐ing processes (Water‐(self)purification Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.13.--CICES-2.2.5.2:-Regulation-of-the-chemical-condition-of-freshwaters-by-liv%E2%80%90ing-processes-(Water%E2%80%90(self)purification-Tool))
 
-[14. comming soon]()
+[14. CICES 2.2.6.2: Temperature Regulation (Cooling Intensity Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.14.-CICES-2.2.6.2:-Temperature-Regulation-(Cooling-Intensity-Tool))
 
-[15. comming soon]()
+[15. CICES 3.1.1.1: Recuperation through physical interaction with nature (Recreation ‘active’ Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.15.-CICES-3.1.1.1:-Recuperation-through-physical-interaction-with-nature-(Recreation-%E2%80%98active%E2%80%99-Tool))
 
-[16. comming soon]()
+[16. CICES 3.1.1.2: Recuperation through passive interaction with nature (Rec‐reation ‘passive’ Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.16.-CICES-3.1.1.2:-Recuperation-through-passive-interaction-with-nature-(Rec%E2%80%90reation-%E2%80%98passive%E2%80%99-Tool))
 
-[17. comming soon]()
+[17. CICES 3.1.2.3, 3.2.1.1 & 6.2.2.1 Characteristics with natural, spiritual and symbolic meaning (Natural, Spiritual and Symbolic Meaning Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.17.-CICES-3.1.2.3,-3.2.1.1-&-6.2.2.1-Characteristics-with-natural,-spiritual-and-symbolic-meaning-(Natural,-Spiritual-and-Symbolic-Meaning-Tool))
 
-[18. comming soon]()
+[18. CICES 3.1.2.4: Aesthetic experiences in nature (Aesthetic Experience Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.18.-CICES-3.1.2.4:-Aesthetic-experiences-in-nature-(Aesthetic-Experience-Tool))
 
-[19. comming soon]()
+[19. CICES 3.1.2.2 Teaching and further education & CICES 3.1.2.1 Research and ecological knowledge (Teaching & Further Education Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.19.-CICES-3.1.2.2-Teaching-and-further-education-&-CICES-3.1.2.1-Research-and-ecological-knowledge-(Teaching-&-Further-Education-Tool))
 
-[20. comming soon]()
+[20. CICES 4.2.2.1: Groundwater recharge (Base Flow Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.20.-CICES-4.2.2.1:-Groundwater-recharge-(Base-Flow-Tool))
 
-[21. comming soon]()
+[21. CICES 5.1.1.3: Reduction of contaminants by soils and protection of groundwater (Reduction of Contaminants by Soils Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.21.-CICES-5.1.1.3:-Reduction-of-contaminants-by-soils-and-protection-of-groundwater-(Reduction-of-Contaminants-by-Soils-Tool))
 
-[22. comming soon]()
+[22. Frequently Asked Questions (FAQ)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.22.-Frequently-Asked-Questions-(FAQ))
 
-[23. comming soon]()
+[23. Troubleshooting](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.23.-Troubleshooting)
 
-[24. comming soon]()
+[24. Terms of Use](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.24.-Terms-of-Use)
 
-[25. comming soon]()
+[25. Disclaimer](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.25.-Disclaimer)
 
-## Method Sheets (CICES):
+## [Method Sheets (CICES):](https://github.com/imecogip/EnhancES/wiki/0.0.0.3.0-Method-Sheets)
 
 [1.1.1.1 Agricultural-Site-Quality-Index (ASQI)](https://github.com/imecogip/EnhancES/wiki/1.1.1.1-Agricultural-Site-Quality-Index-(ASQI))
 
