@@ -3,7 +3,7 @@
 
 Welcome to the EnhancES wiki!
 
-Soon you will find the completely updated "Manual" here.
+Here you will our up-to-date "Manual".
 
 ## Manual
 
