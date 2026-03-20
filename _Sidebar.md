@@ -55,6 +55,8 @@ Welcome to the EnhancES Wiki! You'll find our whole documentation here soon.
 
 [25. Disclaimer](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.25.-Disclaimer)
 
+[26. Impressum](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.25.-Impressum)
+
 ## [Method Sheets (CICES):](https://github.com/imecogip/EnhancES/wiki/0.0.0.3.0-Method-Sheets)
 
 [1.1.1.1 Agricultural-Site-Quality-Index (ASQI)](https://github.com/imecogip/EnhancES/wiki/1.1.1.1-Agricultural-Site-Quality-Index-(ASQI))
