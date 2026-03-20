@@ -37,7 +37,7 @@ Welcome to the EnhancES Wiki! You'll find our whole documentation here soon.
 
 [16. CICES 3.1.1.2: Recuperation through passive interaction with nature (Rec‐reation ‘passive’ Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.16.-CICES-3.1.1.2:-Recuperation-through-passive-interaction-with-nature-(Rec%E2%80%90reation-%E2%80%98passive%E2%80%99-Tool))
 
-[17. CICES 3.1.2.3, 3.2.1.1 & 6.2.2.1 Characteristics with natural, spiritual and symbolic meaning (Natural, Spiritual and Symbolic Meaning Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.17.-CICES-3.1.2.3,-3.2.1.1-&-6.2.2.1-Characteristics-with-natural,-spiritual-and-symbolic-meaning-(Natural,-Spiritual-and-Symbolic-Meaning-Tool))
+[17. CICES 3.1.2.3, 3.2.1.1 & 6.2.2.1: Characteristics with natural, spiritual and symbolic meaning (Natural, Spiritual and Symbolic Meaning Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.17.-CICES-3.1.2.3,-3.2.1.1-&-6.2.2.1:-Characteristics-with-natural,-spiritual-and-symbolic-meaning-(Natural,-Spiritual-and-Symbolic-Meaning-Tool))
 
 [18. CICES 3.1.2.4: Aesthetic experiences in nature (Aesthetic Experience Tool)](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.18.-CICES-3.1.2.4:-Aesthetic-experiences-in-nature-(Aesthetic-Experience-Tool))
 
