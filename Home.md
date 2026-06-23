@@ -3,9 +3,15 @@
 
 Welcome to the EnhancES wiki!
 
-Here you will our up-to-date "Manual".
+# Videos (Tutorials, Lectures, training modules, etc. ):
 
-## Manual
+You can find them here:
+
+https://moodle.ruhr-uni-bochum.de/course/view.php?id=71604
+
+# Manual
+
+Here you will our up-to-date "Manual".
 
 [01. Introduction](https://github.com/imecogip/EnhancES/wiki/0.0.0.0.01.-Introduction)
 
